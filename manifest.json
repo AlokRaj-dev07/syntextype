@@ -1,0 +1,17 @@
+{
+  "name": "SyntaxType",
+  "short_name": "SyntaxType",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0d11",
+  "theme_color": "#f59e0b",
+  "description": "SyntaxType — Precision Offline Typing & Multi-Line Coding Studio with per-word latency tracking, mechanical sound, and Beginner Academy.",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
