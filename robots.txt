@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alokraj-dev07.github.io/syntaxtype/sitemap.xml
